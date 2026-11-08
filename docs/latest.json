@@ -1,13 +1,11 @@
 {
-  "scanned_at": "2026-11-01T08:25:11.098Z",
-  "previous_scan": "2026-10-25T08:26:15.563Z",
-  "links_checked": 199429,
-  "unique_links": 17198,
+  "scanned_at": "2026-11-08T08:24:42.219Z",
+  "previous_scan": "2026-11-01T08:25:11.098Z",
+  "links_checked": 199890,
+  "unique_links": 17270,
   "confirmed_dead": 11,
   "new_since_last_run": [],
-  "resolved_since_last_run": [
-    "https://customexcelspreadsheets.com/contact-us/"
-  ],
+  "resolved_since_last_run": [],
   "all_dead": [
     {
       "url": "https://www.excel-university.com/perform-approximate-match-and-fuzzy-lookup-in-excel/:censored:32:e471e4a74c:/wp-content/uploads/20130411a.png",
@@ -133,15 +131,6 @@
       ]
     },
     {
-      "url": "https://podcasts.apple.com/us/podcast/a-visit-with-the-founder-of-excel-university/id1501065666?i=1000659818564",
-      "status": "503",
-      "internal": false,
-      "pages_affected": 1,
-      "found_on": [
-        "/media/"
-      ]
-    },
-    {
       "url": "https://www.amazon.com/s?k=excel+university+lenning",
       "status": "503",
       "internal": false,
@@ -149,29 +138,11 @@
       "found_on": [
         "/book/"
       ]
-    },
-    {
-      "url": "https://www.excelcampus.com/",
-      "status": "521",
-      "internal": false,
-      "pages_affected": 1,
-      "found_on": [
-        "/tips-from-20-excel-experts/"
-      ]
-    },
-    {
-      "url": "https://www.excelcampus.com/functions/dynamic-array-formulas-spill-ranges/",
-      "status": "521",
-      "internal": false,
-      "pages_affected": 1,
-      "found_on": [
-        "/excel-2019-and-o365-ebook/"
-      ]
     }
   ],
   "suppressed": {
-    "bot_protection": 44,
-    "reader_comments": 24,
+    "bot_protection": 604,
+    "reader_comments": 20,
     "not_real_urls": 9,
     "failed_confirmation": 1
   }
