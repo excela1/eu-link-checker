@@ -1,7 +1,7 @@
 # Dead link report
 
-**Scanned:** 2026-11-08T08:24:42.219Z
-**Links checked:** 199890 (17270 unique)
+**Scanned:** 2026-11-15T08:24:24.368Z
+**Links checked:** 200211 (17317 unique)
 **Confirmed dead:** 11
 
 ## New since last run (0)
@@ -38,7 +38,7 @@ _None._
 
 | Reason | Count |
 |---|---|
-| Bot protection (401/403/405/429/999) | 604 |
-| Reader comment links | 20 |
+| Bot protection (401/403/405/429/999) | 609 |
+| Reader comment links | 21 |
 | Not real URLs (`http://n/a` etc.) | 9 |
 | Failed confirmation re-check | 1 |
