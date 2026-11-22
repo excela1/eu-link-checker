@@ -1,8 +1,8 @@
 {
-  "scanned_at": "2026-11-15T08:24:24.368Z",
-  "previous_scan": "2026-11-08T08:24:42.219Z",
-  "links_checked": 200211,
-  "unique_links": 17317,
+  "scanned_at": "2026-11-22T08:25:14.582Z",
+  "previous_scan": "2026-11-15T08:24:24.368Z",
+  "links_checked": 200470,
+  "unique_links": 17354,
   "confirmed_dead": 11,
   "new_since_last_run": [],
   "resolved_since_last_run": [],
@@ -131,18 +131,27 @@
       ]
     },
     {
-      "url": "https://www.amazon.com/s?k=excel+university+lenning",
+      "url": "http://www.amazon.com/dp/1484979559",
       "status": "503",
       "internal": false,
       "pages_affected": 1,
       "found_on": [
-        "/book/"
+        "/free-kindle-version-of-eu-v2/"
+      ]
+    },
+    {
+      "url": "http://www.amazon.com/dp/1484979559/",
+      "status": "503",
+      "internal": false,
+      "pages_affected": 1,
+      "found_on": [
+        "/excel-university-volume-2-now-available/"
       ]
     }
   ],
   "suppressed": {
-    "bot_protection": 609,
-    "reader_comments": 21,
+    "bot_protection": 606,
+    "reader_comments": 22,
     "not_real_urls": 9,
     "failed_confirmation": 1
   }
