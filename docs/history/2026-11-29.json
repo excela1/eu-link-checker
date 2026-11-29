@@ -1,0 +1,70 @@
+{
+  "scanned_at": "2026-11-29T08:41:02.927Z",
+  "previous_scan": "2026-11-22T08:25:14.582Z",
+  "links_checked": 200578,
+  "unique_links": 17287,
+  "confirmed_dead": 1,
+  "new_since_last_run": [],
+  "resolved_since_last_run": [
+    "https://www.excel-university.com/perform-approximate-match-and-fuzzy-lookup-in-excel/:censored:32:e471e4a74c:/wp-content/uploads/20130411a.png",
+    "https://www.excel-university.com/perform-approximate-match-and-fuzzy-lookup-in-excel/:censored:32:e471e4a74c:/wp-content/uploads/20130411b.png",
+    "https://www.excel-university.com/perform-approximate-match-and-fuzzy-lookup-in-excel/:censored:32:e471e4a74c:/wp-content/uploads/20130411c.png",
+    "https://www.excel-university.com/perform-approximate-match-and-fuzzy-lookup-in-excel/:censored:32:e471e4a74c:/wp-content/uploads/20130411d.png",
+    "https://www.excel-university.com/perform-approximate-match-and-fuzzy-lookup-in-excel/:censored:32:e471e4a74c:/wp-content/uploads/20130411e.png",
+    "https://www.excel-university.com/perform-approximate-match-and-fuzzy-lookup-in-excel/:censored:32:e471e4a74c:/wp-content/uploads/20130411f.png",
+    "https://www.excel-university.com/quickly-insert-the-sum-function/:censored:32:e471e4a74c:/wp-content/uploads/subtotalmacro.xls",
+    "https://www.excel-university.com/quickly-insert-the-sum-function/:censored:32:e471e4a74c:/wp-content/uploads/SUMShortcut.xlsx",
+    "https://www.excel-university.com/retrieve-values-from-many-workbooks/:censored:32:e471e4a74c:/wp-content/uploads/DataFiles.zip",
+    "http://www.xdrive.com/"
+  ],
+  "all_dead": [
+    {
+      "url": "https://www.microsoft.com/en-us/download/details.aspx?id=15011",
+      "status": "404",
+      "internal": false,
+      "pages_affected": 1,
+      "found_on": [
+        "/perform-approximate-match-and-fuzzy-lookup-in-excel/"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "url": "https://hubs.ly/Q03vvw5j0",
+      "status": "400",
+      "internal": false,
+      "pages_affected": 5,
+      "found_on": [
+        "/investment-evaluation-toolkit/",
+        "/loan-calculations-from-first-payment-to-payoff/",
+        "/modified-internal-rate-of-return-mirr/",
+        "/money-math-five/",
+        "/pivottable-auto-refresh/"
+      ]
+    },
+    {
+      "url": "http://excel-fsm.pxf.io/c/1334247/505863/8682",
+      "status": "400",
+      "internal": false,
+      "pages_affected": 1,
+      "found_on": [
+        "/pivottable-calendar/"
+      ]
+    },
+    {
+      "url": "https://www.amazon.com/s?k=excel+university+lenning",
+      "status": "503",
+      "internal": false,
+      "pages_affected": 1,
+      "found_on": [
+        "/book/"
+      ]
+    }
+  ],
+  "suppressed": {
+    "bot_protection": 611,
+    "reader_comments": 21,
+    "not_real_urls": 9,
+    "failed_confirmation": 1
+  }
+}
