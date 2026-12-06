@@ -1,17 +1,20 @@
 # Dead link report
 
-**Scanned:** 2026-11-29T08:41:02.927Z
-**Links checked:** 200578 (17287 unique)
-**Confirmed dead:** 1
+**Scanned:** 2026-12-06T08:24:43.965Z
+**Links checked:** 200883 (17365 unique)
+**Confirmed dead:** 2
 
-## New since last run (0)
-
-_None._
-
-## All confirmed dead (1)
+## New since last run (1)
 
 | Status | Link | Pages | Example |
 |---|---|---|---|
+| 404 | http://www.cch.com/ | 1 | /articles/journal-of-acct/get-the-word-out/ |
+
+## All confirmed dead (2)
+
+| Status | Link | Pages | Example |
+|---|---|---|---|
+| 404 | http://www.cch.com/ | 1 | /articles/journal-of-acct/get-the-word-out/ |
 | 404 | https://www.microsoft.com/en-us/download/details.aspx?id=15011 | 1 | /perform-approximate-match-and-fuzzy-lookup-in-excel/ |
 
 ## Needs review - 5xx, promoted if still failing next run (3)
@@ -28,7 +31,7 @@ _None._
 
 | Reason | Count |
 |---|---|
-| Bot protection (401/403/405/429/999) | 611 |
+| Bot protection (401/403/405/429/999) | 44 |
 | Reader comment links | 21 |
 | Not real URLs (`http://n/a` etc.) | 9 |
 | Failed confirmation re-check | 1 |
