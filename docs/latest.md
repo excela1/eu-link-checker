@@ -1,20 +1,20 @@
 # Dead link report
 
-**Scanned:** 2026-12-06T08:24:43.965Z
-**Links checked:** 200883 (17365 unique)
+**Scanned:** 2026-12-13T08:25:11.739Z
+**Links checked:** 200962 (17437 unique)
 **Confirmed dead:** 2
 
 ## New since last run (1)
 
 | Status | Link | Pages | Example |
 |---|---|---|---|
-| 404 | http://www.cch.com/ | 1 | /articles/journal-of-acct/get-the-word-out/ |
+| 404 | **(internal)** https://www.excel-university.com/wp-content/plugins/bb-plugin/fonts/fontawesome/7.2.0/webfonts/fa-solid-900.woff2 | 2 | /skills-survey/ |
 
 ## All confirmed dead (2)
 
 | Status | Link | Pages | Example |
 |---|---|---|---|
-| 404 | http://www.cch.com/ | 1 | /articles/journal-of-acct/get-the-word-out/ |
+| 404 | **(internal)** https://www.excel-university.com/wp-content/plugins/bb-plugin/fonts/fontawesome/7.2.0/webfonts/fa-solid-900.woff2 | 2 | /skills-survey/ |
 | 404 | https://www.microsoft.com/en-us/download/details.aspx?id=15011 | 1 | /perform-approximate-match-and-fuzzy-lookup-in-excel/ |
 
 ## Needs review - 5xx, promoted if still failing next run (3)

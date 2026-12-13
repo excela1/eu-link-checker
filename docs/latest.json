@@ -1,29 +1,33 @@
 {
-  "scanned_at": "2026-12-06T08:24:43.965Z",
-  "previous_scan": "2026-11-29T08:41:02.927Z",
-  "links_checked": 200883,
-  "unique_links": 17365,
+  "scanned_at": "2026-12-13T08:25:11.739Z",
+  "previous_scan": "2026-12-06T08:24:43.965Z",
+  "links_checked": 200962,
+  "unique_links": 17437,
   "confirmed_dead": 2,
   "new_since_last_run": [
     {
-      "url": "http://www.cch.com/",
+      "url": "https://www.excel-university.com/wp-content/plugins/bb-plugin/fonts/fontawesome/7.2.0/webfonts/fa-solid-900.woff2",
       "status": "404",
-      "internal": false,
-      "pages_affected": 1,
+      "internal": true,
+      "pages_affected": 2,
       "found_on": [
-        "/articles/journal-of-acct/get-the-word-out/"
+        "/skills-survey/",
+        "/start-here/"
       ]
     }
   ],
-  "resolved_since_last_run": [],
+  "resolved_since_last_run": [
+    "http://www.cch.com/"
+  ],
   "all_dead": [
     {
-      "url": "http://www.cch.com/",
+      "url": "https://www.excel-university.com/wp-content/plugins/bb-plugin/fonts/fontawesome/7.2.0/webfonts/fa-solid-900.woff2",
       "status": "404",
-      "internal": false,
-      "pages_affected": 1,
+      "internal": true,
+      "pages_affected": 2,
       "found_on": [
-        "/articles/journal-of-acct/get-the-word-out/"
+        "/skills-survey/",
+        "/start-here/"
       ]
     },
     {
