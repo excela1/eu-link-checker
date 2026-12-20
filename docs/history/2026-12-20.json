@@ -1,0 +1,68 @@
+{
+  "scanned_at": "2026-12-20T08:14:09.772Z",
+  "previous_scan": "2026-12-13T08:25:11.739Z",
+  "links_checked": 201429,
+  "unique_links": 17449,
+  "confirmed_dead": 2,
+  "new_since_last_run": [],
+  "resolved_since_last_run": [],
+  "all_dead": [
+    {
+      "url": "https://www.excel-university.com/wp-content/plugins/bb-plugin/fonts/fontawesome/7.2.0/webfonts/fa-solid-900.woff2",
+      "status": "404",
+      "internal": true,
+      "pages_affected": 1,
+      "found_on": [
+        "/skills-survey/"
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/download/details.aspx?id=15011",
+      "status": "404",
+      "internal": false,
+      "pages_affected": 1,
+      "found_on": [
+        "/perform-approximate-match-and-fuzzy-lookup-in-excel/"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "url": "https://hubs.ly/Q03vvw5j0",
+      "status": "400",
+      "internal": false,
+      "pages_affected": 5,
+      "found_on": [
+        "/investment-evaluation-toolkit/",
+        "/loan-calculations-from-first-payment-to-payoff/",
+        "/modified-internal-rate-of-return-mirr/",
+        "/money-math-five/",
+        "/pivottable-auto-refresh/"
+      ]
+    },
+    {
+      "url": "http://excel-fsm.pxf.io/c/1334247/505863/8682",
+      "status": "400",
+      "internal": false,
+      "pages_affected": 1,
+      "found_on": [
+        "/pivottable-calendar/"
+      ]
+    },
+    {
+      "url": "https://www.amazon.com/s?k=excel+university+lenning",
+      "status": "503",
+      "internal": false,
+      "pages_affected": 1,
+      "found_on": [
+        "/book/"
+      ]
+    }
+  ],
+  "suppressed": {
+    "bot_protection": 45,
+    "reader_comments": 21,
+    "not_real_urls": 9,
+    "failed_confirmation": 1
+  }
+}

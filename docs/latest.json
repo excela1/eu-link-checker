@@ -1,33 +1,19 @@
 {
-  "scanned_at": "2026-12-13T08:25:11.739Z",
-  "previous_scan": "2026-12-06T08:24:43.965Z",
-  "links_checked": 200962,
-  "unique_links": 17437,
+  "scanned_at": "2026-12-20T08:14:09.772Z",
+  "previous_scan": "2026-12-13T08:25:11.739Z",
+  "links_checked": 201429,
+  "unique_links": 17449,
   "confirmed_dead": 2,
-  "new_since_last_run": [
-    {
-      "url": "https://www.excel-university.com/wp-content/plugins/bb-plugin/fonts/fontawesome/7.2.0/webfonts/fa-solid-900.woff2",
-      "status": "404",
-      "internal": true,
-      "pages_affected": 2,
-      "found_on": [
-        "/skills-survey/",
-        "/start-here/"
-      ]
-    }
-  ],
-  "resolved_since_last_run": [
-    "http://www.cch.com/"
-  ],
+  "new_since_last_run": [],
+  "resolved_since_last_run": [],
   "all_dead": [
     {
       "url": "https://www.excel-university.com/wp-content/plugins/bb-plugin/fonts/fontawesome/7.2.0/webfonts/fa-solid-900.woff2",
       "status": "404",
       "internal": true,
-      "pages_affected": 2,
+      "pages_affected": 1,
       "found_on": [
-        "/skills-survey/",
-        "/start-here/"
+        "/skills-survey/"
       ]
     },
     {
@@ -74,7 +60,7 @@
     }
   ],
   "suppressed": {
-    "bot_protection": 44,
+    "bot_protection": 45,
     "reader_comments": 21,
     "not_real_urls": 9,
     "failed_confirmation": 1
